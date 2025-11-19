@@ -1,2 +1,2 @@
 # practice-repo
-A practice repo created for COMP2200.EXP &amp; USER INTERFACES("UX&amp;UI") class.
+A practice repository created for the COMP2200.EXP & USER INTERFACES ("UX & UI") class. This repository showcases the process of creating a repository, making modifications, and staging/committing changes using Git commands.
